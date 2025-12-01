@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Raja Venkata Sai Charan Teja — Portfolio</title>
+  <meta name="description" content="Portfolio of Raja Venkata Sai Charan Teja — Android & Full-stack Developer" />
+  <style>
+    /* ---------- Reset & base ---------- */
+    :root{
+      --bg:#f7fafc; --card:#ffffff; --muted:#6b7280;
+      --accent:#4f46e5; --accent-600:#4338ca; --border: #e6e9ee;
+      --radius:16px; --glass: rgba(255,255,255,0.6);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body,#root{height:100%}
+    body{
+      margin:0; background:var(--bg); color:#0f172a;
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      line-height:1.5; font-size:16px;
+    }
+    a{color:var(--accent); text-decoration:none}
+    img{max-width:100%; display:block}
+
+    /* ---------- Layout ---------- */
+    .container{max-width:980px; margin:28px auto; padding:20px}
+    header{display:flex; gap:18px; align-items:center; justify-content:space-between; margin-bottom:18px}
+    .brand{display:flex; gap:16px; align-items:center}
+    .avatar{
+      width:86px; height:86px; border-radius:999px;
+      display:flex; align-items:center; justify-content:center;
+      font-weight:700; color:white; font-size:20px;
+      background: linear-gradient(135deg,#6366f1 0%, #ec4899 100%);
+      flex-shrink:0;
+      box-shadow:0 6px 18px rgba(15,23,42,0.08);
+    }
+    h1{margin:0; font-size:22px; letter-spacing:-0.2px}
+    .subtitle{margin-top:6px; color:var(--muted); font-size:14px}
+
+    .actions{display:flex; gap:10px; align-items:center}
+    .btn{
+      padding:9px 14px; border-radius:10px; font-weight:600; font-size:14px;
+      border:1px solid var(--border); background:white; cursor:pointer;
+      box-shadow:0 2px 8px rgba(15,23,42,0.04)
+    }
+    .btn-primary{background:var(--accent); color:white; border-color:transparent}
+    .btn-ghost{background:transparent}
+
+    /* ---------- Sections ---------- */
+    .grid{display:grid; gap:18px}
+    @media (min-width:900px){ .grid.cols-2{ grid-template-columns: 1fr 320px } }
+
+    .card{
+      background:var(--card); padding:18px; border-radius:var(--radius);
+      box-shadow:0 6px 20px rgba(2,6,23,0.04); border:1px solid var(--border);
+    }
+    section h2{margin:0 0 10px 0; font-size:18px}
+
+    /* Projects list */
+    .projects{display:grid; gap:12px}
+    .project{display:flex; justify-content:space-between; gap:12px; padding:12px; border-radius:12px; border:1px solid #f0f1f5}
+    .project-left{max-width:74%}
+    .project h3{margin:0; font-size:15px}
+    .project p{margin:6px 0 0 0; color:var(--muted); font-size:14px}
+
+    /* tags */
+    .tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+    .tag{font-size:13px; padding:6px 10px; border-radius:999px; border:1px solid #edf2ff; background:#fbfbff; color:#0f172a}
+
+    /* Right column (skills, contact) */
+    .meta{display:flex; flex-direction:column; gap:12px}
+    .meta .list{display:flex; flex-direction:column; gap:8px; color:var(--muted); font-size:14px}
+
+    /* footer */
+    footer{margin-top:28px; text-align:center; color:var(--muted); font-size:13px}
+
+    /* small screens */
+    @media (max-width:600px){
+      header{flex-direction:column; align-items:flex-start; gap:12px}
+      .actions{align-self:stretch; justify-content:space-between}
+      .avatar{width:70px; height:70px}
+      .grid.cols-2{ grid-template-columns: 1fr }
+    }
+
+    /* subtle utilities */
+    .muted{color:var(--muted)}
+    .small{font-size:13px}
+    .center{display:flex; align-items:center; gap:10px}
+  </style>
+</head>
+<body>
+  <div class="container" id="root">
+    <header>
+      <div class="brand">
+        <div class="avatar">RS</div>
+        <div>
+          <h1>Raja Venkata Sai Charan Teja</h1>
+          <div class="subtitle">Android & Full-stack Developer — Blockchain enthusiast</div>
+          <div class="small muted" style="margin-top:8px">India • Open to opportunities</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="https://www.linkedin.com/in/raja-venkata-sai-charan-teja" target="_blank" rel="noopener">View LinkedIn</a>
+        <a class="btn btn-primary" href="mailto:your.email@example.com">Email Me</a>
+      </div>
+    </header>
+
+    <main class="grid cols-2">
+      <!-- left column -->
+      <div style="display:flex; flex-direction:column; gap:18px">
+        <!-- About -->
+        <section class="card">
+          <h2>About</h2>
+          <p class="muted small" style="margin-top:10px">
+            I'm Raja (also shown as "Raja Sai Charan"), an Android-focused developer. I build production-ready mobile apps, integrate hardware features (camera, biometric) and explore blockchain-backed systems for secure applications. I take ideas from prototype to product with clean UX and robust backends.
+          </p>
+
+          <div class="tags" style="margin-top:12px">
+            <div class="tag">Android</div>
+            <div class="tag">Kotlin</div>
+            <div class="tag">Jetpack Compose</div>
+            <div class="tag">CameraX</div>
+            <div class="tag">Biometric</div>
+            <div class="tag">Solidity</div>
+            <div class="tag">React</div>
+            <div class="tag">Node.js</div>
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="card">
+          <h2>Selected Projects</h2>
+
+          <div class="projects" style="margin-top:12px">
+            <article class="project">
+              <div class="project-left">
+                <h3>Vote Chain — Blockchain-based e-voting</h3>
+                <p class="muted small">Design and development of a blockchain-backed electronic voting system. Focus on immutability, auditability and secure ballot flow.</p>
+                <div class="small muted" style="margin-top:8px">Tech: Solidity · Web3 · Node.js · React</div>
+              </div>
+              <div class="center small">
+                <a href="#" class="small">Demo / Code</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-left">
+                <h3>Rail — Kotlin Android app</h3>
+                <p class="muted small">Role-based login (Traveler / Ticket Collector), booking, cancellation, QR-based biometric ticketing using camera/selfie.</p>
+                <div class="small muted" style="margin-top:8px">Tech: Kotlin · Jetpack Compose · CameraX · Firebase</div>
+              </div>
+              <div class="center small">
+                <a href="#" class="small">APK / Repo</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-left">
+                <h3>IRCTC Live Station Integration</h3>
+                <p class="muted small">Integration with IRCTC live-station API (RapidAPI) and handling edge cases where responses return null / invalid data.</p>
+                <div class="small muted" style="margin-top:8px">Tech: REST · Retrofit · Kotlin</div>
+              </div>
+              <div class="center small">
+                <a href="#" class="small">Notes</a>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-left">
+                <h3>Biometric & Camera Integration (Android)</h3>
+                <p class="muted small">Implemented biometric flows and selfie verification for Android devices (API &gt; 24).</p>
+                <div class="small muted" style="margin-top:8px">Tech: BiometricPrompt · CameraX · Kotlin</div>
+              </div>
+              <div class="center small">
+                <a href="#" class="small">Read</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="card">
+          <h2>Experience & Education</h2>
+          <div style="display:grid; gap:10px; margin-top:12px">
+            <div>
+              <strong>Independent Developer</strong>
+              <div class="muted small">Designing and building mobile apps and blockchain prototypes for clients and personal projects.</div>
+              <div class="small muted" style="margin-top:6px">Dates: 2023 — Present</div>
+            </div>
+
+            <div>
+              <strong>Education</strong>
+              <div class="muted small">Add your degree / college here — e.g., B.Tech in Computer Science.</div>
+              <div class="small muted" style="margin-top:6px">Dates: 2019 — 2023 (example)</div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- right column -->
+      <aside class="meta">
+        <div class="card">
+          <h2>Contact</h2>
+          <div class="list" style="margin-top:10px">
+            <div class="small muted"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/raja-venkata-sai-charan-teja" target="_blank" rel="noopener">raja-venkata-sai-charan-teja</a></div>
+            <div class="small muted"><strong>Email:</strong> <a href="mailto:your.email@example.com">rajasaicharan7@gmail.com</a></div>
+            <div class="small muted"><strong>Location:</strong> India</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Skills</h2>
+          <div class="tags" style="margin-top:12px">
+            <div class="tag">Kotlin</div>
+            <div class="tag">Jetpack Compose</div>
+            <div class="tag">Android SDK</div>
+            <div class="tag">CameraX</div>
+            <div class="tag">BiometricPrompt</div>
+            <div class="tag">Firebase</div>
+            <div class="tag">Solidity</div>
+            <div class="tag">Web3</div>
+            <div class="tag">React</div>
+            <div class="tag">Node.js</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Quick Links</h2>
+          <div style="display:flex; flex-direction:column; gap:8px; margin-top:10px;">
+            <a class="btn btn-ghost" href="#" onclick="openLink(event,'#')">Download Resume</a>
+            <a class="btn btn-ghost" href="#" onclick="openLink(event,'#')">View GitHub</a>
+          </div>
+        </div>
+
+        <div class="card small muted">
+          <strong>Note:</strong> Replace placeholder links and email with your real values. Use the buttons above to add direct repo links or an APK.
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      Built with ♥ by Raja — template generated in 2025.
+    </footer>
+  </div>
+
+  <script>
+    // small utilities for link actions (placeholders)
+    function openLink(e, url) {
+      e.preventDefault();
+      if (!url || url === '#') {
+        alert('Replace the placeholder link with your real URL.');
+        return;
+      }
+      window.open(url, '_blank', 'noopener');
+    }
+
+    // keyboard shortcut: press "e" to quickly open email composer (for demo)
+    document.addEventListener('keydown', function(evt){
+      if (evt.key === 'e' && !evt.ctrlKey && !evt.metaKey) {
+        window.location.href = 'mailto:your.email@example.com';
+      }
+    });
+  </script>
+</body>
+</html>
